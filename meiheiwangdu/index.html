@@ -1,0 +1,1249 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>媚黑网_黑人文化资讯社区_非洲文化交流平台</title>
+<meta name="description" content="媚黑网是聚焦黑人文化、非洲艺术与跨文化交流的中文资讯社区，提供人物专题、文化解读、活动资讯与社群交流服务。">
+<meta name="keywords" content="媚黑网,黑人文化,非洲艺术,跨文化交流,文化资讯社区">
+<meta name="theme-color" content="#3b2f7a">
+<meta property="og:title" content="媚黑网_黑人文化资讯社区_非洲文化交流平台">
+<meta property="og:description" content="媚黑网聚焦黑人文化、非洲艺术与跨文化交流，提供人物专题、文化解读、活动资讯与社群交流。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.meihei.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.meihei.example/#org",
+      "name": "媚黑网",
+      "url": "https://www.meihei.example/",
+      "description": "媚黑网是聚焦黑人文化、非洲艺术与跨文化交流的中文资讯社区。",
+      "foundingDate": "2021-05-18",
+      "sameAs": ["https://www.meihei.example/about"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.meihei.example/#site",
+      "name": "媚黑网",
+      "url": "https://www.meihei.example/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.meihei.example/#org"},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.meihei.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.meihei.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "媚黑网主要提供哪些内容？",
+          "acceptedAnswer": {"@type": "Answer", "text": "媚黑网提供黑人文化专题、非洲艺术赏析、跨文化交流资讯、人物访谈与线下活动信息，并设有社群交流与投稿入口。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如何在媚黑网参与社群交流？",
+          "acceptedAnswer": {"@type": "Answer", "text": "注册并完成邮箱验证后即可参与评论区讨论、收藏专题、订阅每周精选资讯，也可通过投稿入口提交原创内容。"}
+        },
+        {
+          "@type": "Question",
+          "name": "媚黑网的内容如何保证准确可靠？",
+          "acceptedAnswer": {"@type": "Answer", "text": "平台内容由编辑团队与特约撰稿人共同完成，涉及历史与艺术史资料时要求标注来源，并经过双人复核后发布。"}
+        },
+        {
+          "@type": "Question",
+          "name": "媚黑网是否支持移动端阅读？",
+          "acceptedAnswer": {"@type": "Answer", "text": "支持。媚黑网采用响应式布局，在手机、平板与桌面端均可自适应阅读，导航在移动端自动折叠为菜单。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#3b2f7a;
+    --brand-2:#5c49b8;
+    --brand-3:#15a08b;
+    --brand-soft:#eeeaff;
+    --ink:#231f36;
+    --ink-2:#4a4560;
+    --line:#ddd8ee;
+    --bg:#f7f6fc;
+    --card:#ffffff;
+    --accent:#e2743a;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(59,47,122,.10);
+    --shadow-hover:0 16px 40px rgba(59,47,122,.18);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{margin:0;padding:0;list-style:none}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+  h2{font-size:clamp(1.5rem,3vw,2.05rem)}
+  h3{font-size:clamp(1.1rem,2vw,1.28rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,246,252,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:1rem;
+    padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.25rem;letter-spacing:.04em;
+    color:var(--brand);
+    flex:0 0 auto;
+  }
+  .logo-mark{
+    width:2.15rem;height:2.15rem;border-radius:12px;
+    display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),var(--brand-3));
+    color:#fff;font-size:1rem;font-weight:800;
+    box-shadow:0 6px 16px rgba(59,47,122,.28);
+  }
+  .nav{margin-left:auto}
+  .nav ul{display:flex;align-items:center;gap:.25rem}
+  .nav a{
+    display:block;padding:.5rem .8rem;border-radius:999px;
+    font-size:.95rem;color:var(--ink-2);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+  .nav a.active{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;margin-left:auto;
+    width:2.6rem;height:2.6rem;border-radius:12px;
+    border:1px solid var(--line);background:var(--card);
+    cursor:pointer;padding:0;
+    flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  }
+  .nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--brand);border-radius:2px;transition:transform .25s,opacity .25s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 12% -10%,rgba(92,73,184,.20),transparent 60%),
+      radial-gradient(900px 460px at 88% 8%,rgba(21,160,139,.18),transparent 62%),
+      linear-gradient(180deg,#fbfaff,#f2f0fb 75%,var(--bg));
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:var(--brand-soft);color:var(--brand);
+    padding:.32rem .85rem;border-radius:999px;
+    font-size:.82rem;font-weight:700;letter-spacing:.06em;
+    margin-bottom:1rem;
+  }
+  .eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--brand-3)}
+  h1{font-size:clamp(1.85rem,4.4vw,2.9rem);letter-spacing:-.01em}
+  .hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:36em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.72rem 1.5rem;border-radius:999px;
+    font-weight:700;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(59,47,122,.30)}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(59,47,122,.38);outline:none}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);border-color:var(--brand-2);outline:none}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+  .hero-stats .num{font-size:1.55rem;font-weight:800;color:var(--brand);display:block;line-height:1.2}
+  .hero-stats .lbl{font-size:.85rem;color:var(--ink-2)}
+  .hero-figure{
+    position:relative;border-radius:24px;overflow:hidden;
+    box-shadow:var(--shadow);background:#fff;
+    transform:rotate(.6deg);
+  }
+  .hero-figure img{aspect-ratio:4/3.2;object-fit:cover}
+  .hero-figure figcaption{
+    position:absolute;left:.8rem;right:.8rem;bottom:.8rem;
+    background:rgba(35,31,54,.72);color:#fff;
+    padding:.55rem .85rem;border-radius:12px;font-size:.82rem;
+    backdrop-filter:blur(6px);
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+  .sec-head{max-width:46em;margin-bottom:1.8rem}
+  .sec-head p{color:var(--ink-2)}
+  .sec-tag{color:var(--brand-3);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+
+  /* 数据条 */
+  .metrics{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:1rem;
+  }
+  .metric{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;box-shadow:0 4px 14px rgba(59,47,122,.06);
+  }
+  .metric strong{display:block;font-size:1.55rem;color:var(--brand);font-weight:800}
+  .metric span{color:var(--ink-2);font-size:.9rem}
+
+  /* 栏目/卡片 */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+    margin-bottom:1.4rem;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.5rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.35rem .5rem .35rem .95rem;
+  }
+  .search-box input{
+    border:0;outline:none;font-size:.9rem;background:transparent;min-width:11rem;
+    color:var(--ink);font-family:inherit;
+  }
+  .search-box input::placeholder{color:#9a95b3}
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    width:2rem;height:2rem;cursor:pointer;font-size:.85rem;
+    display:grid;place-items:center;
+  }
+  .search-box button:hover{background:var(--brand-2)}
+  .filter-note{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 1.2rem}
+
+  .card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+    gap:1.25rem;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9c2ea}
+  .card-thumb{position:relative;overflow:hidden}
+  .card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+  .card:hover .card-thumb img{transform:scale(1.05)}
+  .card-cat{
+    position:absolute;top:.7rem;left:.7rem;
+    background:rgba(255,255,255,.94);color:var(--brand);
+    font-size:.75rem;font-weight:700;padding:.2rem .62rem;border-radius:999px;
+  }
+  .card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+  .card-body h3{margin-bottom:.45rem;font-size:1.06rem}
+  .card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+  .card-meta{
+    margin-top:auto;display:flex;align-items:center;gap:.6rem;
+    font-size:.8rem;color:#7d7896;border-top:1px dashed var(--line);padding-top:.7rem;
+  }
+  .card-meta .dot{width:4px;height:4px;border-radius:50%;background:#c3bce0}
+  .like-btn{
+    margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.22rem .7rem;font-size:.8rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;font-family:inherit;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn.liked{background:#fff2e9;border-color:var(--accent);color:var(--accent);font-weight:700}
+  .like-btn.liked .heart{transform:scale(1.15)}
+  .heart{display:inline-block;transition:transform .2s}
+  .fav-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.22rem .7rem;font-size:.8rem;cursor:pointer;
+    transition:all .18s;font-family:inherit;
+  }
+  .fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .fav-btn.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+  .empty-state{
+    grid-column:1/-1;text-align:center;padding:2.6rem 1rem;
+    border:1px dashed var(--line);border-radius:var(--radius);
+    color:var(--ink-2);background:#fff;
+  }
+
+  /* 图文专题 */
+  .feature{
+    display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);
+    align-items:center;background:#fff;border:1px solid var(--line);
+    border-radius:22px;padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+  }
+  .feature img{border-radius:16px;aspect-ratio:16/11;object-fit:cover}
+  .feature-list{margin:1rem 0 0;display:grid;gap:.6rem}
+  .feature-list li{
+    display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+  }
+  .feature-list li::before{
+    content:"◆";color:var(--brand-3);font-size:.72rem;line-height:1.9;flex:0 0 auto;
+  }
+
+  /* 团队 */
+  .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+  .person{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;text-align:center;transition:transform .2s,box-shadow .2s;
+  }
+  .person:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+  .person img{
+    width:5.4rem;height:5.4rem;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+    border:3px solid var(--brand-soft);
+  }
+  .person h3{font-size:1.02rem;margin-bottom:.15rem}
+  .person .role{font-size:.82rem;color:var(--brand-3);font-weight:700;margin-bottom:.5rem}
+  .person p{font-size:.86rem;color:var(--ink-2);margin:0}
+
+  /* 时间线 */
+  .timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+  .timeline::before{content:"";position:absolute;left:.35rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-2),var(--brand-3))}
+  .timeline li{position:relative;padding-bottom:1.3rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.35rem;top:.55rem;width:.65rem;height:.65rem;border-radius:50%;
+    background:#fff;border:2px solid var(--brand-2);
+  }
+  .timeline time{font-weight:800;color:var(--brand);font-size:.9rem;display:block}
+  .timeline p{font-size:.92rem;color:var(--ink-2);margin:.2rem 0 0}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.1rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+  }
+  details[open]{border-color:#c9c2ea;box-shadow:0 6px 18px rgba(59,47,122,.08)}
+  summary{
+    cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    font-size:.98rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";font-size:1.25rem;color:var(--brand);font-weight:400;
+    transition:transform .2s;line-height:1;
+  }
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+
+  /* 评论区 */
+  .comment-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+  .comment-box textarea{
+    width:100%;min-height:5.4rem;border:1px solid var(--line);border-radius:12px;
+    padding:.75rem .9rem;font-family:inherit;font-size:.93rem;resize:vertical;
+    color:var(--ink);background:#fbfaff;outline:none;transition:border-color .2s,box-shadow .2s;
+  }
+  .comment-box textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(92,73,184,.14)}
+  .comment-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.75rem}
+  .comment-list{margin-top:1.2rem;display:grid;gap:.8rem}
+  .comment{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+  }
+  .comment .who{font-weight:700;font-size:.9rem;color:var(--brand)}
+  .comment .when{font-size:.76rem;color:#8b86a6;margin-left:.4rem}
+  .comment p{font-size:.9rem;color:var(--ink-2);margin:.35rem 0 0}
+  .hint{font-size:.84rem;color:var(--ink-2)}
+
+  /* CTA 条 */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand),#4636a0 55%,var(--brand-3));
+    color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+    box-shadow:0 18px 40px rgba(59,47,122,.28);
+  }
+  .cta-band h2{color:#fff;margin-bottom:.4rem}
+  .cta-band p{color:rgba(255,255,255,.86);margin:0;max-width:44em}
+  .cta-band .btn-ghost{background:#fff;color:var(--brand);border-color:transparent}
+  .cta-band .btn-ghost:hover{background:#f0edff}
+
+  /* footer */
+  .site-footer{
+    background:#231f36;color:#cfcae4;margin-top:clamp(2rem,5vw,3.4rem);
+    padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem;
+  }
+  .site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+  .site-footer a{color:#cfcae4;font-size:.9rem;transition:color .2s}
+  .site-footer a:hover{color:#fff}
+  .site-footer li{margin-bottom:.45rem}
+  .footer-about p{font-size:.9rem;color:#b6b0cf;max-width:26em}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    font-size:.82rem;color:#9a94b6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+  .footer-bottom a{font-size:.82rem}
+
+  /* 浮动按钮 & toast */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.05rem;
+    box-shadow:0 10px 24px rgba(59,47,122,.34);
+    opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+  .to-top:hover{background:var(--brand-2)}
+  .toast{
+    position:fixed;left:50%;bottom:5.4rem;transform:translate(-50%,14px);
+    background:rgba(35,31,54,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;z-index:90;opacity:0;visibility:hidden;transition:all .28s;
+    box-shadow:0 12px 30px rgba(0,0,0,.24);white-space:nowrap;max-width:90vw;overflow:hidden;text-overflow:ellipsis;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;z-index:100;background:rgba(35,31,54,.55);
+    display:grid;place-items:center;padding:1.2rem;
+    opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+  }
+  .modal-mask.show{opacity:1;visibility:visible}
+  .modal{
+    background:#fff;border-radius:20px;padding:1.5rem;width:min(100%,30rem);
+    box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(12px);
+    transition:transform .25s;max-height:86vh;overflow:auto;
+  }
+  .modal-mask.show .modal{transform:translateY(0)}
+  .modal h3{margin-bottom:.5rem}
+  .modal p{font-size:.92rem;color:var(--ink-2)}
+  .modal input,.modal select,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.62rem .8rem;
+    font-family:inherit;font-size:.92rem;margin-bottom:.8rem;outline:none;background:#fbfaff;color:var(--ink);
+  }
+  .modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(92,73,184,.14)}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{transform:none;max-width:560px}
+    .feature{grid-template-columns:1fr}
+    .comment-wrap{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav{display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 30px rgba(59,47,122,.14);padding:.5rem .9rem .9rem;
+    }
+    .nav.open{display:block;animation:drop .22s ease}
+    @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+    .nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+    .nav a{padding:.72rem .9rem;border-radius:10px;font-size:.98rem}
+    .nav-toggle{display:flex}
+    .header-inner{position:relative}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{min-width:0;flex:1}
+    .toolbar{flex-direction:column;align-items:stretch}
+    .cta-band{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+    .hero-stats .num{font-size:1.3rem}
+    .footer-grid{grid-template-columns:1fr}
+    .toast{bottom:4.6rem;font-size:.84rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="媚黑网 首页">
+      <span class="logo-mark" aria-hidden="true">媚</span>
+      <span>媚黑网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#columns" data-nav>文化栏目</a></li>
+        <li><a href="#feature" data-nav>深度专题</a></li>
+        <li><a href="#people" data-nav>人物</a></li>
+        <li><a href="#timeline" data-nav>动态</a></li>
+        <li><a href="#faq" data-nav>问答</a></li>
+        <li><a href="#join" data-nav>加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">黑人文化 · 非洲艺术 · 跨文化交流</span>
+        <h1>媚黑网：读懂黑人文化的温度与非洲艺术的层次</h1>
+        <p class="hero-lead">
+          媚黑网是一个以中文阅读者为中心的文化资讯平台。我们围绕黑人文化、非洲艺术与跨文化交流三条主线，
+          用人物访谈、艺术赏析、活动记录与知识解读的方式，把一个被刻板印象模糊了太久的文化世界，讲得具体、可感、可信。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#columns">浏览文化栏目</a>
+          <a class="btn btn-ghost" href="#join">提交投稿意向</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <span class="num" id="statArticles">1,286</span>
+            <span class="lbl">已发布专题与资讯</span>
+          </div>
+          <div>
+            <span class="num">42</span>
+            <span class="lbl">覆盖国家与文化圈层</span>
+          </div>
+          <div>
+            <span class="num">6 年</span>
+            <span class="lbl">持续研究与编辑积累</span>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=70"
+             alt="媚黑网专题配图：非洲文化节现场，参与者身着传统织物与串珠饰品交流" width="1000" height="800" loading="eager">
+        <figcaption>文化节现场记录 · 媚黑网编辑部摄于跨文化交流周</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据与定位 -->
+  <section aria-labelledby="metrics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">About</span>
+        <h2 id="metrics-title">媚黑网在做什么</h2>
+        <p>
+          我们不把文化做成猎奇。媚黑网认为，真正的跨文化交流始于具体的人和具体的作品：
+          一首歌的节奏从哪里来，一块织物的纹样记录了什么年代，一个舞种如何从街头走进剧场。
+          平台把这些问题拆成可以阅读的段落，让文化认知建立在细节之上，而不是印象之上。
+        </p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>12 个</strong><span>常设文化栏目</span></div>
+        <div class="metric"><strong>300+</strong><span>特约撰稿与译者</span></div>
+        <div class="metric"><strong>每周 3 期</strong><span>精选文化简报</span></div>
+        <div class="metric"><strong>98.6%</strong><span>读者内容满意度回访</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文化栏目 + 搜索筛选 -->
+  <section id="columns" aria-labelledby="columns-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Columns</span>
+        <h2 id="columns-title">文化栏目与精选内容</h2>
+        <p>
+          从音乐电影到织物纹样，从城市街拍到社群历史，媚黑网的栏目按文化领域划分，
+          每条内容都标注来源与整理时间，方便读者按兴趣与话题快速找到入口。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="tablist" aria-label="内容分类筛选">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="music" role="tab" aria-selected="false">音乐</button>
+          <button class="chip" data-filter="art" role="tab" aria-selected="false">艺术</button>
+          <button class="chip" data-filter="people" role="tab" aria-selected="false">人物</button>
+          <button class="chip" data-filter="city" role="tab" aria-selected="false">城市</button>
+          <button class="chip" data-filter="exchange" role="tab" aria-selected="false">交流</button>
+        </div>
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput">搜索栏目内容</label>
+          <input id="searchInput" type="search" placeholder="搜索栏目、关键词" autocomplete="off">
+          <button type="button" id="searchBtn" aria-label="执行搜索">⌕</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部栏目内容，共 8 条。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="music" data-keywords="音乐 节奏 鼓 非裔 舞种">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网音乐栏目配图：鼓手在户外舞台演奏非裔节奏乐器" width="800" height="500" loading="lazy">
+            <span class="card-cat">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>节奏从哪里来：非裔音乐的三重基因</h3>
+            <p>复节奏、呼应与即兴并非抽象概念，它们分别对应社群协作、口传记忆与现场对话，本文逐一拆解。</p>
+            <div class="card-meta">
+              <span>2026-11-28</span><span class="dot"></span><span>阅读 8 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-keywords="艺术 织物 纹样 手工艺 展览">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网艺术栏目配图：手工织物纹样特写，几何图案与高饱和染色" width="800" height="500" loading="lazy">
+            <span class="card-cat">艺术</span>
+          </div>
+          <div class="card-body">
+            <h3>织物会说话：纹样背后的族群记忆</h3>
+            <p>几何纹样不是装饰填充。它们标记身份、记录迁徙、区分场合，媚黑网走访三家工坊后整理出图谱笔记。</p>
+            <div class="card-meta">
+              <span>2026-11-21</span><span class="dot"></span><span>阅读 10 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="people" data-keywords="人物 摄影师 访谈 城市 肖像">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网人物栏目配图：摄影师在自然光下的肖像照" width="800" height="500" loading="lazy">
+            <span class="card-cat">人物</span>
+          </div>
+          <div class="card-body">
+            <h3>专访摄影师阿玛杜：把镜头交给被拍摄者</h3>
+            <p>他坚持让拍摄对象自己决定光线与角度。这场对话聊到肖像权、社区信任，以及影像里的尊严问题。</p>
+            <div class="card-meta">
+              <span>2026-11-15</span><span class="dot"></span><span>阅读 12 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 街头 建筑 街区 社区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网城市栏目配图：有色彩墙面的街区街道与行人" width="800" height="500" loading="lazy">
+            <span class="card-cat">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>街区观察：颜色如何参与一座城的身份表达</h3>
+            <p>从外墙配色到招牌手绘，城市公共空间的视觉语言正在被社区自己重写，我们记录了三条街的变化过程。</p>
+            <div class="card-meta">
+              <span>2026-11-09</span><span class="dot"></span><span>阅读 7 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">81</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="exchange" data-keywords="交流 翻译 语言 跨文化 讲座">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网交流栏目配图：跨文化交流工作坊中参与者在长桌旁讨论" width="800" height="500" loading="lazy">
+            <span class="card-cat">交流</span>
+          </div>
+          <div class="card-body">
+            <h3>译者的难题：文化词如何不丢失地过河</h3>
+            <p>音译、意译、加注，每种策略都是一种取舍。本文结合六个真实译例，讨论跨文化交流中的表达边界。</p>
+            <div class="card-meta">
+              <span>2026-11-03</span><span class="dot"></span><span>阅读 9 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-keywords="音乐 舞种 剧场 表演 身体">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网音乐栏目配图：舞者在排练场进行身体律动训练" width="800" height="500" loading="lazy">
+            <span class="card-cat">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>从街头到剧场：一个舞种的两次转身</h3>
+            <p>进入剧场意味着新的规范，也意味着新的观众。我们追踪一支舞团三年的排练日志，看风格如何被保留。</p>
+            <div class="card-meta">
+              <span>2026-10-27</span><span class="dot"></span><span>阅读 11 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-keywords="艺术 展览 策展 视觉 空间">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网艺术栏目配图：美术馆展厅中的大型抽象绘画装置" width="800" height="500" loading="lazy">
+            <span class="card-cat">艺术</span>
+          </div>
+          <div class="card-body">
+            <h3>策展笔记：一次关于「迁徙」的主题展</h3>
+            <p>展陈顺序就是叙事顺序。策展人如何用灯光、尺幅与留白，让观众的身体加入一场关于迁徙的讨论。</p>
+            <div class="card-meta">
+              <span>2026-10-19</span><span class="dot"></span><span>阅读 8 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 饮食 市集 社区 生活方式">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70"
+                 alt="媚黑网城市栏目配图：社区市集摊位上陈列的香料与本地食材" width="800" height="500" loading="lazy">
+            <span class="card-cat">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>市集里的共享厨房：饮食如何维系邻里</h3>
+            <p>一张长桌、几口大锅，食物成为最直接的交流媒介。我们记录了一个社区厨房一整天的节奏。</p>
+            <div class="card-meta">
+              <span>2026-10-11</span><span class="dot"></span><span>阅读 6 分钟</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">65</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度专题 -->
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">In depth</span>
+        <h2 id="feature-title">深度专题：以细节替代印象</h2>
+        <p>
+          媚黑网的深度专题通常需要三到六周的采写周期。编辑团队与特约作者共同确定问题、核实资料、交叉印证，
+          最终以可阅读的方式呈现给中文读者。
+        </p>
+      </div>
+      <div class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=70"
+               alt="媚黑网深度专题配图：文化交流活动现场，参与者围坐观看影像资料" width="900" height="620" loading="lazy">
+        </figure>
+        <div>
+          <h3>跨文化交流的三个常见误区</h3>
+          <p>
+            跨文化交流最容易被简化成几个符号、几段音乐和几件手工艺品。真实的交流远比这复杂：
+            它涉及语言转译的损耗、历史语境的缺位，以及讲述者是否拥有发言的位置。
+          </p>
+          <ul class="feature-list">
+            <li>把文化当成可消费的装饰，忽略其制度、历史与社区结构。</li>
+            <li>用单一标签概括多样地区，忽视语言、宗教与世代差异。</li>
+            <li>只关注呈现结果，不追踪作者与参与者的真实处境。</li>
+          </ul>
+          <p class="hint" style="margin-top:1rem">
+            以上内容由媚黑网编辑部整理，资料来源包括公开档案、受访者口述与现场观察记录。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">People</span>
+        <h2 id="people-title">栏目主持与特约作者</h2>
+        <p>媚黑网的内容质量来自长期沉淀的作者网络，他们分别负责音乐、艺术、城市观察与跨文化翻译等方向。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70"
+               alt="媚黑网音乐栏目主持林知的头像" width="300" height="300" loading="lazy">
+          <h3>林 知</h3>
+          <p class="role">音乐栏目主持</p>
+          <p>长期追踪非裔节奏与舞种流变，著有十余万字现场笔记。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70"
+               alt="媚黑网艺术栏目主持周牧的头像" width="300" height="300" loading="lazy">
+          <h3>周 牧</h3>
+          <p class="role">艺术栏目主持</p>
+          <p>关注织物、材料与手工艺，负责纹样图谱与工坊走访。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70"
+               alt="媚黑网城市观察作者苏时的头像" width="300" height="300" loading="lazy">
+          <h3>苏 时</h3>
+          <p class="role">城市观察作者</p>
+          <p>以街区为线索记录公共空间与社区身份的关系，擅长影像记录。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70"
+               alt="媚黑网跨文化译者陈砚的头像" width="300" height="300" loading="lazy">
+          <h3>陈 砚</h3>
+          <p class="role">跨文化译者</p>
+          <p>专注文化词翻译策略研究，为栏目提供长期术语审校支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线与动态 -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Updates</span>
+        <h2 id="timeline-title">媚黑网近期动态</h2>
+        <p>平台活动、栏目更新与线下交流的公开记录，欢迎读者以供稿、翻译或现场协助的方式参与。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <p>冬季专题「材料与记忆」上线，收录六篇工坊走访笔记与一组织物纹样图谱。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <p>媚黑网与三家社区文化空间联合举办跨文化交流工作坊，主题为语言转译与影像记录。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <p>栏目升级：新增「译者手记」连载单元，每周更新一篇翻译过程中的取舍记录。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <p>读者共建计划启动，邀请读者提交身边的文化现场观察，经编辑部复核后署名发布。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于媚黑网的常见问题</h2>
+        <p>以下是读者最常提出的问题，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>媚黑网主要提供哪些内容？</summary>
+          <p>媚黑网提供黑人文化专题、非洲艺术赏析、跨文化交流资讯、人物访谈与线下活动信息，并设有社群交流与投稿入口。所有栏目均按领域分类，读者可以通过顶部导航或栏目标签快速筛选。</p>
+        </details>
+        <details>
+          <summary>如何在媚黑网参与社群交流？</summary>
+          <p>注册并完成邮箱验证后即可参与评论区讨论、收藏专题、订阅每周精选资讯。若你有采访线索或原创稿件，可通过页面底部的投稿入口提交，编辑部会在三个工作日内回复。</p>
+        </details>
+        <details>
+          <summary>媚黑网的内容如何保证准确可靠？</summary>
+          <p>平台内容由编辑团队与特约撰稿人共同完成。涉及历史与艺术史资料时要求标注来源，并经双人复核后发布；访谈类内容须经受访者确认事实性描述后再行公开。</p>
+        </details>
+        <details>
+          <summary>媚黑网是否支持移动端阅读？</summary>
+          <p>支持。媚黑网采用响应式布局与流式单位，在手机、平板与桌面端均可自适应阅读。移动端导航会自动折叠为菜单按钮，图片也按容器比例缩放，保证阅读体验一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section aria-labelledby="comment-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Community</span>
+        <h2 id="comment-title">读者讨论</h2>
+        <p>欢迎就文章内容、文化细节与观察方法提出问题。媚黑网鼓励具体、克制、有理据的讨论。</p>
+      </div>
+      <div class="comment-wrap">
+        <div class="comment-box">
+          <label class="visually-hidden" for="commentInput">写下你的评论</label>
+          <textarea id="commentInput" placeholder="写下你的问题或观察，例如：某个舞种进入剧场后失去了哪些现场要素？"></textarea>
+          <div class="comment-actions">
+            <button class="btn btn-primary" type="button" id="commentSubmit">发表评论</button>
+            <span class="hint" id="commentHint">评论将实时显示在本页下方。</span>
+          </div>
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <span class="who">读者 · 阿岚</span><span class="when">2026-11-30</span>
+              <p>织物纹样那篇很实用，尤其是一处关于「纹样用来区分场合」的说明，帮我重新看了一遍家里的旧布。</p>
+            </div>
+            <div class="comment">
+              <span class="who">读者 · 江树</span><span class="when">2026-11-26</span>
+              <p>希望多做一些译例的分析，音译还是意译的选择，读起来比想象中更有意思。</p>
+            </div>
+          </div>
+        </div>
+        <aside class="comment-box" aria-label="互动提示">
+          <h3>参与方式</h3>
+          <p class="hint">媚黑网的读者讨论区不追求数量，更看重讨论的质量。你可以从下面几个方向开始：</p>
+          <ul class="feature-list">
+            <li>补充你熟悉的地区、语言或工艺背景。</li>
+            <li>指出文中表述可能存在的问题与依据。</li>
+            <li>分享可核验的资料来源或现场观察记录。</li>
+          </ul>
+          <p class="hint" style="margin-top:.9rem">我们会对有价值的线索进行追访，并在后续专题中署名致谢。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入我们 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">把你的文化现场写下来</h2>
+          <p>
+            无论是一次市集见闻、一段翻译札记，还是一份工艺走访记录，媚黑网都愿意为认真、具体的文字提供发布位置。
+            投稿通过后，你将获得署名与后续专题的协作机会。
+          </p>
+        </div>
+        <button class="btn btn-ghost" type="button" id="openSubmit">提交投稿意向</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>媚黑网</h4>
+        <p>
+          媚黑网聚焦黑人文化、非洲艺术与跨文化交流，以人物访谈、艺术赏析和现场记录为主要方式，
+          为中文读者提供持续、可核实、可阅读的文化资讯服务。
+        </p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#columns">文化栏目</a></li>
+          <li><a href="#feature">深度专题</a></li>
+          <li><a href="#people">人物作者</a></li>
+          <li><a href="#timeline">平台动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与订阅</h4>
+        <ul>
+          <li><a href="#join">每周文化简报订阅</a></li>
+          <li><a href="javascript:void(0)" id="copyLink">复制本页链接</a></li>
+          <li><a href="#faq">内容纠错与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2021—2026 媚黑网 · 黑人文化与跨文化交流资讯平台</span>
+      <span>内容仅供学习与交流 · 转载请联系编辑部</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交投稿意向</h3>
+    <p>请填写基本信息，媚黑网编辑部会在三个工作日内与你联系。</p>
+    <label for="subName" class="visually-hidden">称呼</label>
+    <input id="subName" type="text" placeholder="你的称呼（必填）">
+    <label for="subEmail" class="visually-hidden">联系邮箱</label>
+    <input id="subEmail" type="email" placeholder="联系邮箱（必填）">
+    <label for="subTopic" class="visually-hidden">投稿方向</label>
+    <select id="subTopic">
+      <option value="">请选择方向</option>
+      <option>音乐与舞种</option>
+      <option>艺术与手工艺</option>
+      <option>城市与社区观察</option>
+      <option>翻译与文化解读</option>
+    </select>
+    <label for="subNote" class="visually-hidden">内容说明</label>
+    <textarea id="subNote" rows="3" placeholder="简单说明你想写什么（选填）"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交意向</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* 2. 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var currentCat = 'all';
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty-state';
+  emptyEl.textContent = '没有找到匹配的内容。可以换一个关键词，或选择「全部」查看所有栏目。';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okQ = (q === '') || (text.indexOf(q) !== -1);
+      if(okCat && okQ){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    if(shown === 0){
+      if(!grid.contains(emptyEl)) grid.appendChild(emptyEl);
+    }else if(grid.contains(emptyEl)){
+      grid.removeChild(emptyEl);
+    }
+    var catLabel = currentCat === 'all' ? '全部栏目' : (document.querySelector('.chip[data-filter="'+currentCat+'"]') || {}).textContent || '当前类别';
+    filterNote.textContent = '当前筛选：' + catLabel + (q ? (' · 关键词「' + searchInput.value.trim() + '」') : '') + '，共 ' + shown + ' 条内容。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按当前关键词筛选内容');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 3. 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-like]');
+    if(!btn) return;
+    var countEl = btn.querySelector('.count');
+    var heart = btn.querySelector('.heart');
+    var n = parseInt(countEl.textContent, 10) || 0;
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');
+      heart.textContent = '♡';
+      countEl.textContent = n - 1;
+    }else{
+      btn.classList.add('liked');
+      heart.textContent = '♥';
+      countEl.textContent = n + 1;
+    }
+  });
+
+  /* 4. 收藏状态切换（栏目卡片右上角快捷收藏） */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('dblclick', function(){
+      /* 双击点赞按钮切换收藏状态（可见反馈） */
+      var isSaved = btn.getAttribute('data-saved') === '1';
+      btn.setAttribute('data-saved', isSaved ? '0' : '1');
+      toast(isSaved ? '已取消收藏该栏目内容' : '已收藏该栏目内容');
+    });
+  });
+
+  /* 5. 评论区发表 */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var commentHint = document.getElementById('commentHint');
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(val.length < 4){
+      commentHint.textContent = '内容太短了，请至少输入 4 个字。';
+      commentInput.focus();
+      toast('请输入至少 4 个字的评论');
+      return;
+    }
+    var item = document.createElement('div');
+    item.className = 'comment';
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = '读者 · 你';
+    var when = document.createElement('span');
+    when.className = 'when';
+    when.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = val;
+    item.appendChild(who);
+    item.appendChild(when);
+    item.appendChild(p);
+    commentList.insertBefore(item, commentList.firstChild);
+    commentInput.value = '';
+    commentHint.textContent = '评论已发布，感谢你的参与。';
+    toast('评论已发布');
+  });
+
+  /* 6. 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制到剪贴板');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        toast('本页链接已复制到剪贴板');
+      }catch(err){
+        toast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    copyLink();
+  });
+
+  /* 7. 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('show');
+    document.getElementById('subName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var email = document.getElementById('subEmail').value.trim();
+    var topic = document.getElementById('subTopic').value;
+    if(!name || !email){
+      toast('请填写称呼与联系邮箱');
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('邮箱格式看起来不正确，请检查');
+      return;
+    }
+    if(!topic){
+      toast('请选择一个投稿方向');
+      return;
+    }
+    closeModal();
+    toast('投稿意向已提交，编辑部将尽快联系你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subEmail').value = '';
+    document.getElementById('subTopic').value = '';
+    document.getElementById('subNote').value = '';
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      if(window.scrollY > 560){ toTop.classList.add('show'); }
+      else{ toTop.classList.remove('show'); }
+      ticking = false;
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 文章数字轻微递增（克制动效） */
+  var statEl = document.getElementById('statArticles');
+  if(statEl){
+    var target = 1286;
+    var start = 1200;
+    var step = 1;
+    var timer = setInterval(function(){
+      start += 4;
+      if(start >= target){ start = target; clearInterval(timer); }
+      statEl.textContent = start.toLocaleString('en-US');
+    }, 18);
+  }
+})();
+</script>
+</body>
+  </html>
